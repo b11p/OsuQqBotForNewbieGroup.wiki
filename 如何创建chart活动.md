@@ -17,7 +17,7 @@ group 123456789, 23456789
 
 map 1262832 mode 0
 no fail
-ban ht
+no ban
 force hdhr
 require fl
 score score/5055480*acc
