@@ -22,3 +22,23 @@ force hdhr
 require fl
 score score/5055480*acc
 ```
+
+## 修改chart
+修改chart的方法和创建类似
+```
+chart 1
+desc 修改描述
+no end
+pp 1500-3000
+admin add 654321987
+group remove 123456789
+
+no map 1262832
+
+map 1262833 mode 0
+no fail
+no ban
+force hdhr
+require fl
+score score/5055480*acc
+```
