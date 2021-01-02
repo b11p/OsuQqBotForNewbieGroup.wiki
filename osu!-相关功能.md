@@ -2,6 +2,16 @@
 ## 绑定账号
 见 [将 QQ 号与 osu! 账号绑定](https://github.com/bltsheep/OsuQqBotForNewbieGroup/wiki/%E5%B0%86-QQ-%E5%8F%B7%E4%B8%8E-osu!-%E8%B4%A6%E5%8F%B7%E7%BB%91%E5%AE%9A)。
 
+## 联动功能
+### 阿日
+```
+arily!!
+```
+### 妈船
+```
+妈船？
+```
+
 ## 查看 PP-TTH 曲线
 ### 说明
 查看自己的 PP-TTH 曲线。纵轴是 PP，横轴是 TTH。可以与其他人对比。
